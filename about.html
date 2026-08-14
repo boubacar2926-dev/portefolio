@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boubacar Ba — À Propos</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#080808',
+            card: '#141414',
+            lime: '#d0ff52',
+            muted: '#8e8e93',
+            borderDark: '#1a1a1a'
+          },
+          fontFamily: {
+            heading: ['Oswald', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-heading { font-family: 'Oswald', sans-serif; }
+  </style>
+</head>
+<body class="bg-bg text-white font-body antialiased selection:bg-lime selection:text-black">
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-bg/90 backdrop-blur border-b border-borderDark">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-8 md:px-12 py-5">
+      <a href="index.html" class="font-heading uppercase text-lg tracking-wider text-white hover:text-lime transition-colors">
+        BOUBACAR BA
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-8 text-xs text-gray-300">
+        <a href="index.html#projets" class="hover:text-white transition-colors">Projets</a>
+        <a href="about.html" class="text-lime font-semibold transition-colors">À propos</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <button class="md:hidden text-white focus:outline-none" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden flex flex-col gap-3 px-8 pb-6 text-xs text-gray-300 bg-bg border-b border-borderDark">
+      <a href="index.html#projets" class="py-1 hover:text-white">Projets</a>
+      <a href="about.html" class="py-1 text-lime font-semibold">À propos</a>
+      <a href="#contact" class="py-1 hover:text-white">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-8 md:px-12">
+
+    <!-- 1. SECTION À PROPOS DE MOI -->
+    <section class="py-16 border-b border-borderDark space-y-12">
+      <div class="grid md:grid-cols-[360px_1fr] gap-8 items-start">
+        <h1 class="font-heading font-bold text-3xl sm:text-4xl tracking-wider uppercase text-white whitespace-nowrap">À PROPOS DE MOI</h1>
+        
+        <div class="space-y-6 max-w-xl">
+          <h2 class="text-xl font-semibold text-white leading-snug">
+            Je suis développeur web basé à DAKAR, titulaire d'une Licence en Génie Logiciel.
+          </h2>
+          
+          <div class="space-y-4 text-gray-400 text-xs leading-relaxed">
+            <p>
+              Je suis développeur basé à Dakar, passionné par la création de solutions web performantes et accessibles. Avec ma formation en génie logiciel, je mets un point d'honneur à allier rigueur technique, lisibilité du code et expérience utilisateur de qualité.
+            </p>
+            <p>
+              Mon stack de prédilection inclut PHP, Laravel, Tailwind CSS et JavaScript. En dehors du développement, je suis passionné de football et toujours curieux d'apprendre de nouvelles technologies.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#" class="inline-flex items-center gap-2 bg-lime text-black font-heading font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-full hover:bg-white transition-all">
+              TÉLÉCHARGER CV
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            </a>
+
+            <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-full bg-card border border-borderDark text-lime flex items-center justify-center hover:bg-lime hover:text-black transition-all">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+
+            <a href="#" aria-label="GitHub" class="w-10 h-10 rounded-full bg-card border border-borderDark text-lime flex items-center justify-center hover:bg-lime hover:text-black transition-all">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full bg-[#1c1c1c] rounded-2xl overflow-hidden h-[380px] md:h-[450px]">
+        <img src="i.jpeg" alt="Boubacar Ba" class="w-full h-full object-cover object-top">
+      </div>
+    </section>
+
+    <!-- 2. MES COMPÉTENCES -->
+    <section class="py-16 border-b border-borderDark grid md:grid-cols-[360px_1fr] gap-8 items-start">
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl tracking-wider uppercase text-white whitespace-nowrap">MES COMPÉTENCES</h2>
+      
+      <div class="space-y-6 max-w-xl">
+        <p class="text-gray-400 text-xs leading-relaxed">
+          Je perfectionne continuellement ma maîtrise des technologies web modernes pour concevoir des applications fluides, modulaires et robustes.
+        </p>
+
+        <div class="space-y-3 pt-2">
+          <div class="flex flex-wrap gap-3">
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">HTML / CSS</span>
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">JAVASCRIPT</span>
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">TAILWIND CSS</span>
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">BOOTSTRAP</span>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">PHP</span>
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">LARAVEL</span>
+            <span class="px-6 py-2 border border-gray-800 rounded-full text-[11px] font-medium tracking-wider text-gray-300 uppercase">GIT / GITHUB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MON EXPÉRIENCE -->
+    <section class="py-16 border-b border-borderDark grid md:grid-cols-[360px_1fr] gap-8 items-start">
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl tracking-wider uppercase text-white whitespace-nowrap">MON EXPÉRIENCE</h2>
+      
+      <div class="space-y-10 max-w-xl">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="font-semibold text-base text-white">Développeur Web Freelance</h3>
+            <span class="text-xs text-gray-400">Présent</span>
+          </div>
+          <p class="text-gray-400 text-xs leading-relaxed">
+            Conception et développement de solutions web sur-mesure (notamment des plateformes de gestion et interfaces d'administration), avec une attention particulière portée à l'architecture du code, la responsive design et l'expérience utilisateur.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="font-semibold text-base text-white">Projet GesFoot — Gestion de Club</h3>
+              <p class="text-xs text-lime font-medium mt-0.5">Projet Personnel / Académique</p>
+            </div>
+            <span class="text-xs text-gray-400">2026</span>
+          </div>
+          <p class="text-gray-400 text-xs leading-relaxed">
+            Modélisation et développement d'une application complète de gestion de statistiques, rôles et convocations pour clubs de football.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTRONS EN CONTACT -->
+    <section id="contact" class="py-16 grid md:grid-cols-[360px_1fr] gap-8 items-stretch pb-16">
+      
+      <!-- Colonne Gauche -->
+      <div class="flex flex-col justify-between py-1">
+        <div class="space-y-6">
+          <h2 class="font-heading font-bold text-3xl sm:text-4xl tracking-wider uppercase text-white md:whitespace-nowrap">ENTRONS EN CONTACT</h2>
+          
+          <div class="space-y-1 text-xs text-gray-400">
+            <p>Dites bonjour à <a href="mailto:boubacarba8762926@gmail.com" class="text-gray-300 underline underline-offset-2 hover:text-lime transition-colors">boubacarba8762926@gmail.com</a></p>
+            <p>Pour en savoir plus, voici mon <a href="#" class="text-gray-300 underline underline-offset-2 hover:text-lime transition-colors">cv</a></p>
+          </div>
+
+          <div class="flex items-center gap-4 text-lime pt-2">
+            <a href="#" aria-label="LinkedIn" class="hover:text-white transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="#" aria-label="GitHub" class="hover:text-white transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="text-[11px] text-gray-500 pt-12 md:pt-0">
+          © 2026 Boubacar Ba
+        </div>
+      </div>
+
+      <!-- Colonne Droite (Formulaire) -->
+      <form class="space-y-4 max-w-xl w-full" onsubmit="event.preventDefault();">
+        <div class="space-y-1">
+          <label for="name" class="block text-[11px] text-gray-400">Nom Complet</label>
+          <input type="text" id="name" placeholder="Ton nom" class="w-full bg-[#141414] border border-transparent rounded px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-lime transition-colors">
+        </div>
+        
+        <div class="space-y-1">
+          <label for="email" class="block text-[11px] text-gray-400">Email</label>
+          <input type="email" id="email" placeholder="ton.email@example.com" class="w-full bg-[#141414] border border-transparent rounded px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-lime transition-colors">
+        </div>
+        
+        <div class="space-y-1">
+          <label for="subject" class="block text-[11px] text-gray-400">Sujet</label>
+          <input type="text" id="subject" placeholder="Sujet du message" class="w-full bg-[#141414] border border-transparent rounded px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-lime transition-colors">
+        </div>
+        
+        <div class="space-y-1">
+          <label for="message" class="block text-[11px] text-gray-400">Message</label>
+          <textarea id="message" rows="4" placeholder="Ton message..." class="w-full bg-[#141414] border border-transparent rounded px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-lime transition-colors resize-none"></textarea>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" class="bg-lime text-black font-heading font-bold text-xs uppercase tracking-wider px-8 py-3 rounded-full hover:bg-white transition-all">
+            ENVOYER
+          </button>
+        </div>
+      </form>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
